@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 01 - HAOHAO Audio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="product-page">
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">HAOHAO AUDIO</div>
+            <nav>
+                <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="bai01.html" class="active">Sản phẩm</a></li>
+                    <li><a href="bai03.html">Nhạc</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-text">
+                    <h1>Âm Thanh Vượt Trội <br> Tự Do Tuyệt Đối</h1>
+                    <p>Công nghệ chống ồn AI mới nhất.</p>
+                    <button class="btn">Mua Ngay</button>
+                </div>
+                <div class="hero-img">
+                    <img src="images/anh1.jpg" alt="Tai nghe" onerror="this.src='https://via.placeholder.com/500'">
+                </div>
+            </div>
+        </section>
+
+       <!-- SHOWROOM (Yêu cầu đề 2) -->
+<section class="section-padding container text-center"
+style="display:flex; justify-content:center; gap:20px; align-items:center; flex-wrap:wrap;">
+
+<h2 class="section-title" style="width:100%;">Showroom Cửa Hàng</h2>
+
+<img src="images/anh1.jpg" 
+style="width:400px; height:200px; object-fit:cover;" 
+class="showroom-img" 
+alt="Showroom" 
+onerror="this.src='https://via.placeholder.com/800x400?text=Showroom+Image'">
+
+<img src="images/anh2.jpg" 
+style="width:400px; height:200px; object-fit:cover;" 
+class="showroom-img" 
+alt="Showroom" 
+onerror="this.src='https://via.placeholder.com/800x400?text=Showroom+Image'">
+
+<img src="images/anh3.jpg" 
+style="width:400px; height:200px; object-fit:cover;" 
+class="showroom-img" 
+alt="Showroom" 
+onerror="this.src='https://via.placeholder.com/800x400?text=Showroom+Image'">
+
+</section>
+
+        
+ 
+        <section class="section-padding container">
+            <h2 class="section-title">Tính Năng</h2>
+            <div class="features-grid">
+                <div class="feature-item"><i class="fas fa-volume-mute"></i><h3>Chống ồn</h3></div>
+                <div class="feature-item"><i class="fas fa-battery-full"></i><h3>Pin 24h</h3></div>
+                <div class="feature-item"><i class="fab fa-bluetooth-b"></i><h3>Bluetooth 5.2</h3></div>
+            </div>
+        </section>
+
+        <section class="section-padding container">
+            <h2 class="section-title">Thư Viện Ảnh</h2>
+            <div class="gallery-box">
+                <div class="main-image">
+                    <img id="current-img" src="images/anh1.jpg" onerror="this.src='https://via.placeholder.com/600x400'">
+                </div>
+                <div class="thumbs">
+                    <img src="images/anh1.jpg" class="thumb active-thumb" onclick="changeImage(this)" onerror="this.src='https://via.placeholder.com/150'">
+                    <img src="images/anh2.jpg" class="thumb" onclick="changeImage(this)" onerror="this.src='https://via.placeholder.com/150'">
+                    <img src="images/anh3.jpg" class="thumb" onclick="changeImage(this)" onerror="this.src='https://via.placeholder.com/150'">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>&copy; 2025 HAOHAO Audio</p></footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

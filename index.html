@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Chủ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">MY WEB</div>
+            <nav>
+                <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" class="active">Trang chủ</a></li>
+                    <!-- SỬA LINK Ở ĐÂY -->
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="bai01.html">Bài 01</a></li>
+                    <li><a href="bai02.html">Bài 02</a></li>
+                    <li><a href="bai03.html">Bài 03</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- HERO -->
+        <section class="section-padding text-center">
+            <img src="images/avatar.jpg" alt="Avatar" class="avatar" onerror="this.src='https://via.placeholder.com/150'">
+            <h1>Nguyễn Phạm Chí Thành</h1>
+            <p>MSSV: 231A010308</p>
+        </section>
+
+        <!-- QUIZ (Bài 34) -->
+        <section class="section-padding text-center">
+            <h2 class="section-title">Trắc Nghiệm</h2>
+            <div class="quiz-box">
+                
+                    <img id="current-img" src="images/anhkq.jpg" onerror="this.src='https://via.placeholder.com/600x400'">
+                
+            </div>
+        </section>
+
+        <!-- NEWS IFRAME -->
+        <section class="section-padding text-center">
+            <h2 class="section-title">Tin Tức</h2>
+            <div class="iframe-wrapper">
+                <iframe src="https://vi.m.wikipedia.org/wiki/Trang_Ch%C3%ADnh" title="Tin Tức"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span>. <a href="hosting_guide.txt" target="_blank">Hướng dẫn Hosting</a></p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

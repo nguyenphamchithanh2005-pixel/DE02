@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 03 - Music Player</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="music-body">
+    <header class="main-header" style="background:rgba(0,0,0,0.5);">
+        <div class="container header-content">
+            <div class="logo">MUSIC</div>
+            <nav>
+                <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="bai03.html" class="active">Nhạc</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="player-card">
+        <img src="images/avatar.jpg" class="disk" alt="Cover" onerror="this.src='https://via.placeholder.com/150'">
+        
+        <h2 id="mTitle">Song Title</h2>
+        <p id="mArtist" style="color:#ccc;">Artist</p>
+
+        <div class="equalizer">
+            <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+        </div>
+
+        <div style="height:5px; background:#555; border-radius:5px; margin:15px 0; overflow:hidden;">
+            <div id="progressBar" style="height:100%; width:0%; background:#3498db;"></div>
+        </div>
+
+        <audio id="mainAudio"></audio>
+
+        <div class="controls">
+            <button class="btn-ctrl" id="shuffleBtn" onclick="toggleShuffle(this)">🔀</button>
+            <button class="btn-ctrl" onclick="prevSong()">⏮</button>
+            <button class="btn-ctrl" id="playBtn" onclick="togglePlay()" style="font-size:2rem;">▶</button>
+            <button class="btn-ctrl" onclick="nextSong()">⏭</button>
+            <button class="btn-ctrl" id="repeatBtn" onclick="toggleRepeat(this)">🔁</button>
+        </div>
+
+        <div class="playlist" id="playlist"></div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">ABOUT</div>
+            <nav>
+                <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="bai01.html">Bài 01</a></li>
+                    <li><a href="bai02.html">Bài 02</a></li>
+                    <li><a href="bai03.html">Bài 03</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ID này dùng để JS đổi màu nền -->
+    <main class="container" id="about">
+        <section class="section-padding text-center">
+            <h1>Về Bản Thân</h1>
+            
+            <div style="margin: 20px 0;">
+                <!-- Yêu cầu: Avatar Filter Effect -->
+                <img src="images/avatar.jpg" class="avatar avatar-filter" alt="Avatar" onerror="this.src='https://via.placeholder.com/150'">
+            </div>
+            
+            <h2>Nguyễn Phạm Chí Thành</h2>
+            <p>Ngày sinh: 02/06/2005</p>
+
+            <!-- Yêu cầu: Danh sách sở thích -->
+            <div style="margin-top: 30px;">
+                <h3>Sở Thích </h3>
+                <ul class="hobbies-list">
+                    <li class="hobby-item">Lập Trình Web</li>
+                    <li class="hobby-item">Nghe Nhạc</li>
+                    <li class="hobby-item">Đá Bóng</li>
+                </ul>
+            </div>
+
+            <!-- Yêu cầu: Embed Video -->
+            <div style="margin-top: 40px;">
+                <h3>Video Yêu Thích</h3>
+                <iframe width="100%" height="400" src="https://www.youtube.com/embed/jfKfPfyJRdk" title="YouTube video" style="border:none; border-radius:10px; max-width: 700px;"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span>. <a href="hosting_guide.txt"></a></p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
